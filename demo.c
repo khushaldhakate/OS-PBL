@@ -5,7 +5,7 @@ int main() {
     int alloc[5][5], max[5][5], need[5][5];
     int avail[5], finish[5] = {0}, safe[5], count = 0;
 
-    printf("Enter number of departments: ");
+    printf("Enter number of Process: ");
     scanf("%d", &p);
 
     printf("Enter number of resources: ");
