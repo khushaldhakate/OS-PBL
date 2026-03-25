@@ -15,11 +15,29 @@ int main() {
     for(i=0;i<p;i++)
         for(j=0;j<r;j++)
             scanf("%d",&alloc[i][j]);
+    
+printf("\nAllocation Matrix:\n");
+for(i=0;i<p;i++) {
+    for(j=0;j<r;j++) {
+        printf("%d ", alloc[i][j]);
+    }
+    printf("\n");
+}
+
 
     printf("Enter Maximum Matrix:\n");
     for(i=0;i<p;i++)
         for(j=0;j<r;j++)
             scanf("%d",&max[i][j]);
+
+
+printf("\nMaximum Matrix:\n");
+for(i = 0; i < p; i++) {
+    for(j = 0; j < r; j++) {
+        printf("%d ", max[i][j]);
+    }
+    printf("\n");
+}
 
     printf("Enter Available Resources:\n");
     for(i=0;i<r;i++)
